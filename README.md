@@ -24,7 +24,7 @@ skill-management/
 
 | Skill | 说明 | 路径 |
 | --- | --- | --- |
-| *(待添加)* | - | - |
+| `readonly-ops-triage` | 代码级强制只读远程运维排查 Skill（含只读 SSH 白名单、可控多级跳转、纯代码模块标签路由与三层收敛规范） | [skills/readonly-ops-triage](./skills/readonly-ops-triage) |
 
 ## 使用方式
 
