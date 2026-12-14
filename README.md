@@ -1,0 +1,40 @@
+# Skill Management
+
+个人工作中总结与沉淀的 AI Agent Skills 集合。
+
+## 目录结构
+
+```text
+skill-management/
+├── README.md
+├── CONTRIBUTING.md
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── suggestion.md
+│   └── PULL_REQUEST_TEMPLATE.md
+└── skills/
+    └── <skill-name>/
+        ├── SKILL.md          # Skill 核心说明与指令
+        ├── references/       # 可选：参考资料与规范
+        └── scripts/          # 可选：辅助脚本
+```
+
+## Skill 列表
+
+| Skill | 说明 | 路径 |
+| --- | --- | --- |
+| *(待添加)* | - | - |
+
+## 使用方式
+
+1. 克隆或下载本仓库：
+   ```bash
+   git clone https://github.com/wya261130-sudo/skill-management.git
+   ```
+2. 将 `skills/` 下需要的单个 Skill 目录复制到你的 Agent 全局或项目 Skill 目录中即可使用。
+
+## 反馈与贡献
+
+- **提 Bug / 提建议**：欢迎在 [Issues](../../issues) 中提交问题反馈或改进建议。
+- **提交修复**：本仓库不开放直接推送权限。如需协助修复问题，请先 **Fork** 本仓库，在自己的分支修改后提交 **Pull Request**，经维护者审核通过后合并。详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
