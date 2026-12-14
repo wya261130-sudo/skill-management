@@ -25,6 +25,7 @@ skill-management/
 | Skill | 说明 | 路径 |
 | --- | --- | --- |
 | `readonly-ops-triage` | 代码级强制只读远程运维排查 Skill（含只读 SSH 白名单、可控多级跳转、纯代码模块标签路由与三层收敛规范） | [skills/readonly-ops-triage](./skills/readonly-ops-triage) |
+| `csdn-publisher` | CSDN 技术文章全流程对接与发布 Skill（含脱敏核验、H1 去重导入、配图/封面上传、摘要/标签/专栏配置、每日限额与草稿兜底规范） | [skills/csdn-publisher](./skills/csdn-publisher) |
 
 ## 使用方式
 
